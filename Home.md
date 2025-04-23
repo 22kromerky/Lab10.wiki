@@ -26,6 +26,57 @@ The first portion of this lab includes using the pandas Python library to access
 
 Figure 1: A figure showing the way to keep a record of the prompts you ask the AI helper. 
 
+3. Using the prompt above, ask the AI helper to create a map that pinpoints the location of every station in the database. You can do this by just asking the AI helper to create the map based on the code you used. 
+
+# Part 2 - What's Trending 
+
+4. The first step of part 2 of the lab is to download the narrowresult.csv from the canvas assignment. After this, open the file using Excel and examine the contents of the file, taking note of the headers and different information in the file so you can understand it.
+
+5. Using the chosen AI helper, create a prompt to feed the AI that will generate a Python function that accesses the database, filters for a desired water quality characteristic, and plots those results. Make sure each site is represented as a separate line with a different color, with the Y-axis representing the desired characteristic and the X-axis representing time. 
+
+6. Generate a prompt to feed to the AI that will modify the code so you can ask for two characteristics on the graph at the same time. 
+
+7. Test your code by asking for two characteristics and seeing if they are plotted correctly on the graph. 
+
+# Part 3 - Streamlit
+
+The third portion of this lab is the most time consuming, and involves developing a Streamlit app that allows a user to upload both the databases used in part 1 and 2, to search for a contaminant in the databases. After the contaminant has been chosen, you must be able to define a range of values and dates that you want to display. After the range and dates are modified, the map must show the location of the stations with the chosen contaminant and range measured during the chosen date range. Lastly, you should ask the AI to show a trend over time of the contaminant in all the stations shown. 
+
+8. This step involves setting up the Streamlit environment. Steps 9-12 are grouped together. 
+
+9. Open your Github account, leave the tap open, and then go to streamlit.io. You may browse the website if you would like to better understand how to create the app. 
+
+10. Click the free link on the top right corner of the site to access the sign-in page. Use your Github login to link your Github account to the site. 
+
+11. Authorize Streamlit Community Cloud to access your Github account and verify your email account. 
+
+12. Authorize Streamlit's access again to finish setting up your account. 
+
+Steps 13-18  help with creating the app itself. 
+
+13. Go back to your open Github tab and create a new public repository that will allow you to store your app code. 
+
+14. Under your newly created repository and within the main branch add/create a new empty file and name it streamlit_app.py. Commit these changes. Make sure when doing the commit you make a comment stating what the changes did so the commit will process. 
+
+15. In the Streamlit portal click on "Create app" on the top right corner and after that, select the "Deploy a public app from Github" when asked. 
+
+16. Next, in the repository field select the name of the repository you created for the app. Then, choose the main branch and select the file you just created in step 14 as the maain file path. 
+
+17. You can change the name of your app to something easy to remember. I suggest using your name and Lab10 app as the name. 
+
+18. Click "Deploy". This will then send you to a blank page after the app is finished being creating. Make sure the URL has the correct name. 
+
+Steps 19-22 Help with adding the functions needed to run the app
+
+19. Click the edit button which is the pencil icon and wait for your Github codespaces environment to be created and open. 
+
+20. Ask your AI helper to help you generate the app for Streamlit using the prompt table from earlier and paste your result in the file created in step 14 (streamlit_app.py). 
+
+21. When the code has been typed in, you may now run your app and see if the app works. You can test it by using the simple browser window to run the app. Inevitably, you will run into errors. This is where you can use the prompt table and ask the AI helper to try and debug the program by telling the AI what problems you are having and what errors the code is saying. NOTE: Every time you run the codespaces, you will likely have to install the libraries you want each time. 
+
+22. In the repository for this lab, after you have successfully created an app that does the required actions, you will need to add the file that is named "requirements.txt" into the repository. You will add all of the libraries that need to be installed to run your app. Type each library in a separate line and save and commit the file. 
+
+
 
 
 
@@ -52,32 +103,17 @@ Figure 1: A figure showing the way to keep a record of the prompts you ask the A
 
 ## Test Results
 
-This lab did not accrue any numerical data, but overall, our code was successful in running the robot forward or backward based on keeping the robot a desired distance from an object. Below will be code snippets of the added code to the original Arduino Sketch from previous labs. We also will provide a picture of the serial monitor readings during the running of the code. 
+ 
 
 
-![image](https://github.com/user-attachments/assets/1fdcc68c-4f5d-42b3-a896-8b27a80edea1)
-Figure 3: Shows the output of the serial monitor of the measured distance, setpoint, measurement, and output values. 
 
-![IMG_2958](https://github.com/user-attachments/assets/12ffa298-ceb8-4977-800b-b5f8d5142077)
-Figure 4: Shows the robot being tested a distance away from the object we chose of the back of a computer as the "wall". 
 
-![image](https://github.com/user-attachments/assets/45912da2-ca5a-48cc-8d11-dc0ce47083a7)
-Figure 5: Shows the line of code added that pulls in the library that was installed and uses that library. 
 
-![image](https://github.com/user-attachments/assets/6f5868aa-3cc2-4a3c-a6d6-9fcbb80495da)
-Figure 6: Shows the lines of code added that initialize the different variables of type double that are used in the PID controller, along with the desired distance and a map value that changes the speed range. 
 
-![image](https://github.com/user-attachments/assets/e74259e4-9735-4074-a700-c01cece42c57)
-Figure 7: Shows the code that creates the PID instance and names it myPID. This will later be used to do things such as set the mode to automatic, set the tunings, and compute. 
 
-![image](https://github.com/user-attachments/assets/5ea73921-353c-4783-8b0b-f8eee99ce880)
-Figure 8: Shows the code added to initialize the PID, which sets the parameters and allows the PID controller algorithm to automatically control the output. 
 
-![image](https://github.com/user-attachments/assets/4bd9791a-7d87-4313-8c30-64c03a579e41)
-Figure 9: These two lines of code run the PID and then sets the variable check to a scaled down number from the output value of 0-255 to a new check value from 60-255. The reason for 60 is that is the lowest value that runs the wheels. 
 
-![image](https://github.com/user-attachments/assets/91a3b18f-71b7-4d3e-8b9f-81713bf64ab0)
-Figure 10: These lines of code say that if the distance value read is less than the setpoint value, then run the robot backwards at the speed of the output mapped to check, and if distance is not less than the setpoint value, then run the robot forward at the speed of the output mapped to check. Also the 3 serial print lines print out the variables, setpoint, measurement, and output. 
+
 
 
 ## Discussion
