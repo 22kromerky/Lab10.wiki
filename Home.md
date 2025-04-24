@@ -110,6 +110,11 @@ Figures 5 and 6: Shows the generated code for Part 1. This code will read the fi
 Figure 7: Prompts the AI to create a graph that can plot a desired characteristic on the y-axis and time on the y-axis. 
 
 ### Generated code from Figure 7: 
+![image](https://github.com/user-attachments/assets/ca9506ac-0dfd-44a6-8954-6d0df76a6a89)
+![image](https://github.com/user-attachments/assets/ffaf6634-2cfe-4252-b60f-77b18669be81)
+![image](https://github.com/user-attachments/assets/468f7145-c026-40c5-917e-ffe9d76b02dd)
+
+Figures 8-10: Show the generated code from Claude 3.7 that plots a desired characteristic on the y-axis and time on the x-axis. 
 
 
 
