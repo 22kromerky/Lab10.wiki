@@ -94,6 +94,29 @@ The provided code for this section was changed after debugging, so I will be pos
 
 Figure 3: Shows the prompt created that asked the AI helper to debug an issue regarding finding the water sites. 
 
+![image](https://github.com/user-attachments/assets/070d0a4b-3079-449d-b6fa-78131b46f137)
+
+Figure 4: Asks the AI to create the interactive map that shows the water quality measurement sites found
+
+# Generated Code from Prompts 1, 2, and 3: 
+![image](https://github.com/user-attachments/assets/835c1212-6c0b-4a02-89c4-46c72bd3efe4)
+![image](https://github.com/user-attachments/assets/b652848e-73be-4e7e-99c2-3dd6828edf8d)
+
+Figures 5 and 6: Shows the generated code for Part 1. This code will read the file and search for water quality measurement sites and then when found, store these locations. Then, a interactive map will be created that shows all of the found water quality measurement sites. 
+
+# Part 2 
+![image](https://github.com/user-attachments/assets/4ae57d35-8afd-46f5-a352-c9a2f8fb020c)
+
+Figure 7: Prompts the AI to create a graph that can plot a desired characteristic on the y-axis and time on the y-axis. 
+
+Generated code from Figure 7: 
+
+
+
+
+
+
+
 
 
 
