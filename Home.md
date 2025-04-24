@@ -148,7 +148,9 @@ Figure 17: Shows the prompt fed to the AI to help debug an error in the app code
 
 Link to repository for final code (It is in this repository labeled as Part1Code, Part2OneCharacteristic, and Part2TwoCharacteristic): https://github.com/22kromerky/Lab10.git
 
-Link to App: https://upgraded-space-goldfish-4jv6rv4wxp4pf7457-8501.app.github.dev/
+Link to App (the code is located in this repository under the name streamlit.app.py): https://github.com/22kromerky/Lab10.git
+
+Link to URL to run app: https://upgraded-space-goldfish-4jv6rv4wxp4pf7457-8501.app.github.dev/
 
 
 ## Discussion
