@@ -5,7 +5,7 @@
 
 ## Introduction
 
-The main idea of this lab is to use an AI interface to help create a software that will search a database for specific information. The AI helper will create code functions in Python that will search for a water quality database. The goal is to, with the help of the AI, develop a code that will efficiently locate specific information within a large water database file, clean the data, and then display those results. After this, you will use Streamlit to develop an app for the water qualities. I chose to use Claude 3.5 Sonnet as the AI helper to create the code for this lab. After completion of this lab, I was able to learn that AI is an extremely useful tool in coding, but as humans we need to not just blindly use AI, we need to check over the work AI has created in coding as it makes mistakes sometimes. 
+The main idea of this lab is to use an AI interface to help create a software that will search a database for specific information. The AI helper will create code functions in Python that will search for a water quality database. The goal is to, with the help of the AI, develop a code that will efficiently locate specific information within a large water database file, clean the data, and then display those results. After this, you will use Streamlit to develop an app for the water qualities. I chose to use Claude 3.7 Sonnet as the AI helper to create the code for this lab. After completion of this lab, I was able to learn that AI is an extremely useful tool in coding, but as humans we need to not just blindly use AI, we need to check over the work AI has created in coding as it makes mistakes sometimes. 
 
 ## Materials
 
