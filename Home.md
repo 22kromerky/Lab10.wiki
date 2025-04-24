@@ -9,7 +9,7 @@ The main idea of this lab is to use an AI interface to help create a software th
 
 ## Materials
 
-A computer with internet access and a Python compiler and IDE such as Anaconda Cloud or Google Colab
+A computer with internet access and a Python compiler and IDE such as Anaconda Cloud or Google Colab, access to an LLM AI to generate the code and app. 
 
 ## Methods
 
@@ -78,32 +78,10 @@ Steps 19-22 Help with adding the functions needed to run the app
 
 
 
-
-
-
- 
-
-
-
-
-        
-
-
-
-
-
-
-
-
-          
-
- 
-
-
-
 ## Test Results
 
- 
+The results will be formatted with the prompt table being shown and explained first and then the following generated code from Claude. At the bottom of the results will be a link to the repository for the final code and a link to the app. 
+
 
 
 
