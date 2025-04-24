@@ -80,7 +80,7 @@ Steps 19-22 Help with adding the functions needed to run the app
 
 ## Test Results
 
-The results will be formatted with the prompt table being shown and explained first and then the following generated code from Claude. At the bottom of the results will be a link to the repository for the final code and a link to the app. 
+The results will be formatted with the prompt tables for each part being shown and explained first and then the following generated code from Claude. If debugging was needed, all of the prompts will be shown before the final generated code. At the bottom of the results will be a link to the repository for the final code and a link to the app. 
 
 ### Part 1 
 
@@ -131,6 +131,21 @@ Figures 12-14: Shows the code that will allow the user to plot two characteristi
 
 
 ### Part 3
+![image](https://github.com/user-attachments/assets/6e9effd7-27f4-4ef3-ad41-0bf378dd9f5d)
+
+Figure 15: Shows the prompt that was fed to the AI that prompted the AI to create the app on Streamlit. 
+
+![image](https://github.com/user-attachments/assets/74104047-ea81-4967-b02f-2f6699253354)
+
+Figure 16: Shows a prompt fed to the AI that is asking for help debugging a coding error. 
+
+![image](https://github.com/user-attachments/assets/a9f4fbda-e1b5-4a9f-a968-d1773babc308)
+
+Figure 17: Shows the prompt fed to the AI to help debug an error in the app code. 
+
+### Generated Code for Figure 15: 
+
+
 
 
 
