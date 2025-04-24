@@ -15,7 +15,7 @@ A computer with internet access and a Python compiler and IDE such as Anaconda C
 
 Prior to coming to this lab, there are a couple quick things that need to be downloaded to complete the lab. Make sure to download a Python compiler of your choice, either Anaconda Cloud or Google Colab.  
 
-# Part 1 - Map it
+### Part 1 - Map it
 The first portion of this lab includes using the pandas Python library to access a .csv file. 
 
 1. Locate the station.csv file and download the file in excel. Then open the file in excel and look through the file to understand the different headings and sections.
@@ -28,7 +28,7 @@ Figure 1: A figure showing the way to keep a record of the prompts you ask the A
 
 3. Using the prompt above, ask the AI helper to create a map that pinpoints the location of every station in the database. You can do this by just asking the AI helper to create the map based on the code you used. 
 
-# Part 2 - What's Trending 
+### Part 2 - What's Trending 
 
 4. The first step of part 2 of the lab is to download the narrowresult.csv from the canvas assignment. After this, open the file using Excel and examine the contents of the file, taking note of the headers and different information in the file so you can understand it.
 
@@ -38,7 +38,7 @@ Figure 1: A figure showing the way to keep a record of the prompts you ask the A
 
 7. Test your code by asking for two characteristics and seeing if they are plotted correctly on the graph. 
 
-# Part 3 - Streamlit
+### Part 3 - Streamlit
 
 The third portion of this lab is the most time consuming, and involves developing a Streamlit app that allows a user to upload both the databases used in part 1 and 2, to search for a contaminant in the databases. After the contaminant has been chosen, you must be able to define a range of values and dates that you want to display. After the range and dates are modified, the map must show the location of the stations with the chosen contaminant and range measured during the chosen date range. Lastly, you should ask the AI to show a trend over time of the contaminant in all the stations shown. 
 
@@ -82,7 +82,7 @@ Steps 19-22 Help with adding the functions needed to run the app
 
 The results will be formatted with the prompt table being shown and explained first and then the following generated code from Claude. At the bottom of the results will be a link to the repository for the final code and a link to the app. 
 
-# Part 1 
+### Part 1 
 
 ![image](https://github.com/user-attachments/assets/b996484c-5bf5-4ca0-970d-4bf361ca7ffc)
 
@@ -98,18 +98,18 @@ Figure 3: Shows the prompt created that asked the AI helper to debug an issue re
 
 Figure 4: Asks the AI to create the interactive map that shows the water quality measurement sites found
 
-# Generated Code from Prompts 1, 2, and 3: 
+### Generated Code from Prompts 1, 2, and 3: 
 ![image](https://github.com/user-attachments/assets/835c1212-6c0b-4a02-89c4-46c72bd3efe4)
 ![image](https://github.com/user-attachments/assets/b652848e-73be-4e7e-99c2-3dd6828edf8d)
 
 Figures 5 and 6: Shows the generated code for Part 1. This code will read the file and search for water quality measurement sites and then when found, store these locations. Then, a interactive map will be created that shows all of the found water quality measurement sites. 
 
-# Part 2 
+### Part 2 
 ![image](https://github.com/user-attachments/assets/4ae57d35-8afd-46f5-a352-c9a2f8fb020c)
 
 Figure 7: Prompts the AI to create a graph that can plot a desired characteristic on the y-axis and time on the y-axis. 
 
-Generated code from Figure 7: 
+### Generated code from Figure 7: 
 
 
 
