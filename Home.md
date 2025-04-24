@@ -147,7 +147,7 @@ Figure 17: Shows the prompt fed to the AI to help debug an error in the app code
 
 Link to repository for final code (It is in this repository labeled as Part1Code, Part2OneCharacteristic, and Part2TwoCharacteristic): https://github.com/22kromerky/Lab10.git
 
-Link to App (the code is located under streamlit.app.py, I accidentally used a period instead of underscore): 
+Link to App (the code is located under streamlit.app.py, I accidentally used a period instead of underscore): https://lab10code.streamlit.app/
 
 
 ## Discussion
