@@ -152,13 +152,10 @@ Figures 12-14: Shows the code that will allow the user to plot two characteristi
 
 ## Discussion
 
-There are no proposed questions that need answered, but there are some issues we ran into when doing this lab. First off, it took us a long time to find the correct values for Kp, Ki, and Kd and even after we settled on the values we did, our robot was still not transitioning as smooth as we wanted to. The reasoning behind this we believe, is because we had to borrow motors from Dr. Jarro, therefore, the motors are old and have different strengths. We noticed when testing the minimum value needed to move the wheels that the two were different for each motor, which would cause a problem when the smooth transition tried to be found. From our results, we can learn that finding the perfect value for the PID controller constants is extremely hard, and also many problems arise when using two motors two run two wheels, such as the issue we ran into of different powered motors due to old motors. 
+
 
 ## Conclusion
 
-The main thing learned in this lab is how a PID controller works and how the PID controller can be used in our lives, such as with a robot that is on wheels to keep the robot a desired distance away from an object. This lab allowed us to work with a PID controller and use it in an Arduino IDE sketch. We were able to experiment with different Kp, Ki, and Kd values in order to see how smooth the transition of the robot was from the forward direction to reverse direction and vice versa. The main goal of the lab was to integrate a PID controller into the code used to run the robot, and use that PID controller to keep the robot a desired distance away from an object, by moving either in the forward or backward direction. The values we found that worked best were 10 for Kp, 1.4 for Ki, and 0.3 for Kd. 
-
-Overall, this lab did a good job of introducing us to PID controllers, and allowed us to see in a simple example of how the different constants affect the output which in our case was the robot moving forward or backward. It also helped us understand the loop that is involved in a PID controller. 
 
 
 
@@ -174,15 +171,9 @@ Overall, this lab did a good job of introducing us to PID controllers, and allow
 
 
 
-Code From lab 6: 
 
-![image](https://github.com/user-attachments/assets/48097507-c46f-4fee-9460-4008a7afd312)
-![image](https://github.com/user-attachments/assets/b8729245-8446-4ddf-bb47-dafe9faf73de)
-![image](https://github.com/user-attachments/assets/5787cfd0-527f-45c1-8e96-1fcf44425e99)
-![image](https://github.com/user-attachments/assets/f8b45fee-0e00-4bc8-9213-4444a3882b90)
-![image](https://github.com/user-attachments/assets/a07ad990-ae5a-4102-a64e-e09be4aab015)
-![image](https://github.com/user-attachments/assets/2f50a785-cc23-4eda-8792-80cbfa4a0f77)
 
-Figures 11-16: These figures show the code used from lab 6 as source code that was added onto in this lab. Since this code was written by our group we do not need to cite any author. 
+
+
 
 
