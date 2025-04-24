@@ -5,7 +5,7 @@
 
 ## Introduction
 
-The main idea of this lab is to use an AI interface to help create a software that will search a database for specific information. The AI helper will create code functions in Python that will search for a water quality database. The goal is to, with the help of the AI, develop a code that will efficiently locate specific information within a large water database file, clean the data, and then display those results. After this, you will use Streamlit to develop an app for the water qualities. I chose to use Claude 3.5 Sonnet as the AI helper to create the code for this lab.  
+The main idea of this lab is to use an AI interface to help create a software that will search a database for specific information. The AI helper will create code functions in Python that will search for a water quality database. The goal is to, with the help of the AI, develop a code that will efficiently locate specific information within a large water database file, clean the data, and then display those results. After this, you will use Streamlit to develop an app for the water qualities. I chose to use Claude 3.5 Sonnet as the AI helper to create the code for this lab. After completion of this lab, I was able to learn that AI is an extremely useful tool in coding, but as humans we need to not just blindly use AI, we need to check over the work AI has created in coding as it makes mistakes sometimes. 
 
 ## Materials
 
@@ -16,7 +16,7 @@ A computer with internet access and a Python compiler and IDE such as Anaconda C
 Prior to coming to this lab, there are a couple quick things that need to be downloaded to complete the lab. Make sure to download a Python compiler of your choice, either Anaconda Cloud or Google Colab.  
 
 ### Part 1 - Map it
-The first portion of this lab includes using the pandas Python library to access a .csv file. 
+The first portion of this lab includes a few things such as using the pandas Python library to access a .csv file. It also entails feeding the AI a prompt to create a function that can access the database, filter the database, and display that information on an interactive map. 
 
 1. Locate the station.csv file and download the file in excel. Then open the file in excel and look through the file to understand the different headings and sections.
 
@@ -29,6 +29,7 @@ Figure 1: A figure showing the way to keep a record of the prompts you ask the A
 3. Using the prompt above, ask the AI helper to create a map that pinpoints the location of every station in the database. You can do this by just asking the AI helper to create the map based on the code you used. 
 
 ### Part 2 - What's Trending 
+Part 2 involves using AI to create code that will allow the user to search for a specified characteristic (at first only one, then two), and plot the characteristic on the y-axis of a graph and time on the x-axis of the created graph. 
 
 4. The first step of part 2 of the lab is to download the narrowresult.csv from the canvas assignment. After this, open the file using Excel and examine the contents of the file, taking note of the headers and different information in the file so you can understand it.
 
@@ -143,11 +144,11 @@ Figure 16: Shows a prompt fed to the AI that is asking for help debugging a codi
 
 Figure 17: Shows the prompt fed to the AI to help debug an error in the app code. 
 
-### Generated Code for Figure 15: 
+
 
 Link to repository for final code (It is in this repository labeled as Part1Code, Part2OneCharacteristic, and Part2TwoCharacteristic): https://github.com/22kromerky/Lab10.git
 
-Link to App (the code is located under streamlit.app.py, I accidentally used a period instead of underscore): https://lab10code.streamlit.app/
+Link to App: https://upgraded-space-goldfish-4jv6rv4wxp4pf7457-8501.app.github.dev/
 
 
 ## Discussion
