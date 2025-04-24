@@ -82,6 +82,17 @@ Steps 19-22 Help with adding the functions needed to run the app
 
 The results will be formatted with the prompt table being shown and explained first and then the following generated code from Claude. At the bottom of the results will be a link to the repository for the final code and a link to the app. 
 
+# Part 1 
+
+![image](https://github.com/user-attachments/assets/b996484c-5bf5-4ca0-970d-4bf361ca7ffc)
+
+Figure 2: Shows the goal, AI model, and prompt that was fed into the AI helper to generate a function that provides the information about the location of water quality measurement sites from a file. 
+
+The provided code for this section was changed after debugging, so I will be posting the second prompt that resulted in the final code for part 1, and then will post the generated code. 
+
+![image](https://github.com/user-attachments/assets/2b30e3b6-d313-40e5-a703-29038f8a8334)
+
+Figure 3: Shows the prompt created that asked the AI helper to debug an issue regarding finding the water sites. 
 
 
 
