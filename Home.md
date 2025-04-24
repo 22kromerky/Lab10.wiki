@@ -121,6 +121,12 @@ Figures 8-10: Show the generated code from Claude 3.7 that plots a desired chara
 Figure 11: Shows the prompt fed into Claude 3.7 to be able to plot multiple characteristics at the same time. 
 
 ### Generated code from Figure 11: 
+![image](https://github.com/user-attachments/assets/362b98b5-5c7d-46f2-9bcc-a3c3a45a013d)
+![image](https://github.com/user-attachments/assets/a988c612-0de2-4be5-a2ff-f5c7ca97d3f5)
+![image](https://github.com/user-attachments/assets/d62f4625-2d68-4230-bed6-292031918152)
+
+Figures 12-14: Shows the code that will allow the user to plot two characteristics on the graph on the y-axis and time on the x-axis. 
+
 
 
 
