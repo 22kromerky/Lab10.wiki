@@ -116,6 +116,17 @@ Figure 7: Prompts the AI to create a graph that can plot a desired characteristi
 
 Figures 8-10: Show the generated code from Claude 3.7 that plots a desired characteristic on the y-axis and time on the x-axis. 
 
+![image](https://github.com/user-attachments/assets/cecda97d-177d-4ef7-9d0f-362a7d17683a)
+
+Figure 11: Shows the prompt fed into Claude 3.7 to be able to plot multiple characteristics at the same time. 
+
+### Generated code from Figure 11: 
+
+
+
+### Part 3
+
+
 
 
 
