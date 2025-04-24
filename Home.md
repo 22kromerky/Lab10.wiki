@@ -145,32 +145,21 @@ Figure 17: Shows the prompt fed to the AI to help debug an error in the app code
 
 ### Generated Code for Figure 15: 
 
-Link to repository for final code (It is in this repository labeled as 
+Link to repository for final code (It is in this repository labeled as Part1Code, Part2OneCharacteristic, and Part2TwoCharacteristic): https://github.com/22kromerky/Lab10.git
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Link to App (the code is located under streamlit.app.py, I accidentally used a period instead of underscore): 
 
 
 ## Discussion
+This lab was very useful, but there were some roadblocks that were hit when trying to have the AI helper generate code. One of the problems I ran into was making sure the correct libraries were installed in the code. In some of my cases, I did not install the correct library that the AI told me to install prior to inserting the code. In addition, I had to ask the AI helper to debug my code for both the part one and the app creation. For part one, the issue was my code at first was just printing out that there were no water quality measurement sites found. After requesting the AI debug my code, it ended up working after code was added to correctly read the data. For the app, I had multiple small errors that occurred, that were a ValueError and an error with trying to compare two values. After asking the AI to help debug the app, it was able to quickly add code that worked correctly. From the results obtained, we can learn that AI can be very quick in not only writing code to use, but debugging code if there is an error. It can be a useful tool for coding. 
 
 
 
 ## Conclusion
+
+After the completion of this lab, we were able to use an LLM AI helper to write code in Python that could read through a database and not only output things such as a map and graph, but also create an app that a user could interact with. The AI, which in my case was Claude 3.7, was fed prompts that asked the AI to create functions and in the end create a streamlit app that could be interacted with by the user. This lab was very useful to us as it not only introduced us to how powerful AI tools can be to help write code, but also to help debug code that has been written by a user. After completing this lab, I learned that while the AI is extremely quick at writing code, it does make mistakes sometimes, and as a human, we need to check the AI created code to make sure it works as expected, and if it does not, we can use AI to help debug the code. In the end, this lab helped us create a code to read databases, filter through data, and either make a map, a graph, or a whole app for use. 
+
+I think this lab does a great job of showing us how we can use AI to help us create code quickly, but also a very useful way to check our own code and debug issues. I have in the past spent hours in high school looking through my code for mistakes, and if I were to use a quick search from the AI, it would have saved me a lot of time. Especially with how quickly AI has grown recently, we as future engineers need to know how to use it to help us. 
 
 
 
