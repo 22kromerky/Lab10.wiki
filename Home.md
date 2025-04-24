@@ -20,7 +20,7 @@ The first portion of this lab includes using the pandas Python library to access
 
 1. Locate the station.csv file and download the file in excel. Then open the file in excel and look through the file to understand the different headings and sections.
 
-2. Use your preferred LLM AI helper (our case Claude) and ask the AI to generate a Python function that accesses the database, filters for the names of the water quality measurement sites, and displays the location information for all of the sites with no repetition. Make sure to keep track of the prompts you use with the following table format shown: 
+2. Use your preferred LLM AI helper (our case Claude 3.7) and ask the AI to generate a Python function that accesses the database, filters for the names of the water quality measurement sites, and displays the location information for all of the sites with no repetition. Make sure to keep track of the prompts you use with the following table format shown: 
 
 ![image](https://github.com/user-attachments/assets/30342141-288c-4615-b2ae-1ee5a170a8b7)
 
